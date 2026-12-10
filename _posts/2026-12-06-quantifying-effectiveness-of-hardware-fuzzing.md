@@ -6,12 +6,12 @@ categories:
 tags:
   - 'SoC'
 permalink: /quantifying-effectiveness-of-hardware-fuzzing/
-teaser: /images/2026/metrics_relative_aes.png
+teaser: /images/2026/fuzzers_compared.png
 ---
 
-[![OpenTitan AES functional coverage relative to constrained-random verification, using different coverage metrics to guide the fuzzer.]({{ site.content_base_url }}/images/2026/metrics_relative_aes.png)]({{ site.content_base_url }}/images/2026/metrics_relative_aes.png)
+[![Bug discovery over time for five fuzzers on TLPWM and TLI2C, including pin and TL-UL harness variants.]({{ site.content_base_url }}/images/2026/fuzzers_compared.png)]({{ site.content_base_url }}/images/2026/fuzzers_compared.png)
 
-*OpenTitan AES: functional coverage relative to constrained-random verification; values above zero mean more coverage.*
+*Bug discovery by five fuzzers on TLPWM and TLI2C.*
 
 A good fuzzer is one that finds more real-world bugs than other fuzzers.
 But [Encarsia (2025)](https://www.usenix.org/conference/usenixsecurity25/presentation/bolcskei) has shown that this isn't a practical metric, since real bugs become scarce as designs mature.
@@ -48,9 +48,7 @@ We injected 519 bugs into TLPWM and 1,000 into TLI2C.
 Each fuzzer got one CPU core, with one hour for TLPWM and six hours for TLI2C.
 For FastHWFuzz and RTLFuzzLab, we tried both raw pin inputs and a TL-UL bus harness.
 
-The plots below show bugs found over the original fuzzing time, excluding FPGA replay.
-
-[![Bug discovery over time for five fuzzers on TLPWM and TLI2C, including pin and TL-UL harness variants.]({{ site.content_base_url }}/images/2026/fuzzers_compared.png)]({{ site.content_base_url }}/images/2026/fuzzers_compared.png)
+The plots at the top show bugs found over the original fuzzing time, excluding FPGA replay.
 
 On TLI2C, HW-like-SW finds more bugs than RFUZZ despite generating over 200 times fewer input vectors.
 The bus harness helps FastHWFuzz and RTLFuzzLab on TLPWM, but on TLI2C, RTLFuzzLab's pin harness eventually does better than its bus harness.
@@ -63,10 +61,12 @@ I also built a basic fuzzer that can use line, branch, toggle, assertion, or fun
 We run it with each metric and compare it with the existing constrained-random verification (CRV) suites.
 We measure all of them using the same functional coverage bins defined by the design's verification team.
 
-For the AES plot at the top, we ran each configuration for 3.9 hours with different seeds, measuring 1,512 functional bins.
+For the AES plot below, we ran each configuration for 3.9 hours with different seeds, measuring 1,512 functional bins.
 Changing the seed makes a much bigger difference than changing the coverage metric.
 Line, branch, and toggle coverage give similar results as feedback, while functional coverage comes close to CRV and sometimes beats it.
 CRV is hard to beat because verification engineers have already spent a lot of effort writing constraints and biasing the inputs toward interesting cases.
+
+[![OpenTitan AES functional coverage relative to constrained-random verification, using different coverage metrics to guide the fuzzer.]({{ site.content_base_url }}/images/2026/metrics_relative_aes.png)]({{ site.content_base_url }}/images/2026/metrics_relative_aes.png)
 
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 1rem;">
   <a href="{{ site.content_base_url }}/images/2026/metrics_relative_ibex.png"><img src="{{ site.content_base_url }}/images/2026/metrics_relative_ibex.png" alt="Ibex: functional coverage gap versus CRV across five feedback metrics, using 11,363 bins." loading="lazy"></a>
@@ -74,7 +74,7 @@ CRV is hard to beat because verification engineers have already spent a lot of e
   <a href="{{ site.content_base_url }}/images/2026/metrics_relative_spi.png"><img src="{{ site.content_base_url }}/images/2026/metrics_relative_spi.png" alt="SPI: functional coverage gap versus CRV across five feedback metrics, using 1,648 bins." loading="lazy"></a>
 </div>
 
-*Functional coverage relative to CRV for Ibex, Mailbox, and SPI; click a plot to enlarge.*
+*Functional coverage relative to CRV for AES, Ibex, Mailbox, and SPI; values above zero mean more coverage.*
 
 ## Does more coverage mean more bugs?
 
