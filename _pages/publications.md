@@ -5,6 +5,12 @@ permalink: /publications/
 author_profile: true
 ---
 
+#### SoK: You Find What You Seek — Rethinking Oracles, Guidance, and Input Generation in Hardware Fuzzing
+
+We analyze 52 hardware fuzzers, introduce a new framework connecting their oracles, guidance, and input generation, and compare hardware fuzzing with constrained-random verification (CRV) and other security verification techniques. We recommend explicity aligning fuzzer components with verification objectives, building shared benchmarks for fair and reproducible evaluation, working towards standard boundaries between fuzzer engines and targets and utilizing existing verification assets as much as possible.
+*G Abarajithan, Z Ma, C Tirelli, A Meza, F Restuccia, C Sturton, R Kastner. arXiv preprint.*
+**[[Paper](https://arxiv.org/abs/2609.27300)]**
+
 #### CGRA4ML: A Hardware/Software Framework to Implement Neural Networks for Scientific Edge Computing
   
 An open-source, modular framework generating a parameterizable Coarse-Grained Reconfigurable Array (CGRA) in synthesizable SystemVerilog RTL, tailored to common ML compute patterns for scientific applications.
