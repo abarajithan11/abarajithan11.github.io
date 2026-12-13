@@ -17,8 +17,8 @@ I am a PhD student in [Kastner Research Lab](https://kastner.ucsd.edu/research/)
 
 ## Projects
 
-* **SoC Fuzzing Benchmark:**
-  A standardized testbed to evaluate hardware fuzzers like Intel PreSiFuzz and RFuzz. Maps their bytestreams into AXI and test them on SoC IPs with automatically injected bugs. **[[more...]](/soc-fuzzing-benchmark/)**
+* **Quantifying Effectiveness of Hardware Fuzzing:**
+  An FPGA-accelerared framework comparing fuzzers, harnesses, and coverage metrics using RTL mutation testing 100–1000× faster than simulation. **[[more...]](https://abapages.com/quantifying-effectiveness-of-hardware-fuzzing/)**
 
 * **CGRA4ML:**
   An open-source framework for scientific edge computing that maps DNNs from Python to custom, parameterizable SystemVerilog CGRAs with C firmware with FPGA and ASIC flows. **[[more...]](/cgra4ml/)**
