@@ -39,6 +39,7 @@ I am a PhD student in [Kastner Research Lab](https://kastner.ucsd.edu/research/)
 
 ## Publications
 
+* SoK: You Find What You Seek — Rethinking Oracles, Guidance, and Input Generation in Hardware Fuzzing. **G Abarajithan**, Z Ma, C Tirelli, A Meza, F Restuccia, C Sturton, R Kastner. *arXiv preprint.* **[[link]](https://arxiv.org/abs/2609.27300)**
 * CGRA4ML: A Hardware/Software Framework to Implement Neural Networks for Scientific Edge Computing. **G Abarajithan**, Z Ma, R Munasinghe, F Restuccia, R Kastner. *ACM Transactions on Reconfigurable Technology and Systems, 2026/2024.* **[[link]](https://dl.acm.org/doi/10.1145/3801097)**
 * Within-Camera Multilayer Perceptron DVS Denoising. A Rios-Navarro, S Guo, **G Abarajithan**, K Vijayakumar, et al. *Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops, 2023.* **[[link]](https://arxiv.org/abs/2304.07543)**
 * Kraken: An Efficient Engine with a Uniform Dataflow for Deep Neural Networks. **G Abarajithan**, CUS Edussooriya. *arXiv preprint arXiv:2112.02793, 2021.* **[[link]](https://arxiv.org/abs/2112.02793)**
